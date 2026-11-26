@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# source setup (paths, GPU rename)
-source /nethome/rhakim/projects/deepconfTesting/scripts/setup.sh
+# source setup (paths, GPU rename). PROJECT_DIR names another user's
+# checkout (ExploreExploitThink's scripts/campaign_cell.sh); the submit
+# files leave it unset.
+source "${PROJECT_DIR:-/nethome/rhakim/projects/deepconfTesting}/scripts/setup.sh"
 
 # Activate the conda env. An env that ships its own bin/activate (the
 # conda-pack transplant on LST) is self-contained and activates directly;

@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 
 # setup basic paths
-export PROJECT_DIR=/nethome/rhakim/projects/deepconfTesting
+# The checkout this file belongs to; every caller sources it by its
+# absolute path.
+export PROJECT_DIR=$(dirname "$(dirname "${BASH_SOURCE[0]}")")
 
 # Per-process, node-local compile/JIT caches. Every proc of a `queue N`
 # submission would otherwise share one NFS cache (~/.cache/vllm) under a
